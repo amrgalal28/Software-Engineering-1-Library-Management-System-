@@ -1,0 +1,655 @@
+<mxfile host="app.diagrams.net" modified="2024-04-30T23:22:58.346Z" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36" etag="B2w5ZwT2vbEB0VHK20R-" version="24.3.1" type="device" pages="2">
+  <diagram name="Page-1" id="2YBvvXClWsGukQMizWep">
+    <mxGraphModel dx="60" dy="1559" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="weUQTeZrhC2L_bdFZUZM-46" value="Admin" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=0;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};" parent="1" vertex="1">
+          <mxGeometry x="1590" y="60" width="100" height="1600" as="geometry" />
+        </mxCell>
+        <mxCell id="weUQTeZrhC2L_bdFZUZM-47" value="" style="html=1;points=[];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};fillColor=#d5e8d4;strokeColor=#82b366;" parent="weUQTeZrhC2L_bdFZUZM-46" vertex="1">
+          <mxGeometry x="45" y="60" width="10" height="1520" as="geometry" />
+        </mxCell>
+        <mxCell id="weUQTeZrhC2L_bdFZUZM-48" value="Boundary" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=0;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};" parent="1" vertex="1">
+          <mxGeometry x="1770" y="60" width="100" height="1600" as="geometry" />
+        </mxCell>
+        <mxCell id="weUQTeZrhC2L_bdFZUZM-49" value="" style="html=1;points=[];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};fillColor=#d5e8d4;strokeColor=#82b366;" parent="weUQTeZrhC2L_bdFZUZM-48" vertex="1">
+          <mxGeometry x="45" y="60" width="10" height="1520" as="geometry" />
+        </mxCell>
+        <mxCell id="weUQTeZrhC2L_bdFZUZM-50" value="Makefunctionrequest" style="html=1;verticalAlign=bottom;endArrow=block;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1645" y="130" as="sourcePoint" />
+            <Array as="points">
+              <mxPoint x="1730" y="130" />
+            </Array>
+            <mxPoint x="1815" y="130" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="weUQTeZrhC2L_bdFZUZM-51" value="Bookadded" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;" parent="1" source="weUQTeZrhC2L_bdFZUZM-49" target="weUQTeZrhC2L_bdFZUZM-47" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1650" y="294.65999999999997" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="1745" y="294.65999999999997" />
+            </Array>
+            <mxPoint x="1820" y="294.65999999999997" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="weUQTeZrhC2L_bdFZUZM-52" value="" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" parent="1" vertex="1">
+          <mxGeometry x="1625" y="-10" width="30" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="weUQTeZrhC2L_bdFZUZM-53" value="Control" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=0;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};" parent="1" vertex="1">
+          <mxGeometry x="1920" y="60" width="100" height="1600" as="geometry" />
+        </mxCell>
+        <mxCell id="weUQTeZrhC2L_bdFZUZM-54" value="" style="html=1;points=[];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};fillColor=#d5e8d4;strokeColor=#82b366;" parent="weUQTeZrhC2L_bdFZUZM-53" vertex="1">
+          <mxGeometry x="45" y="60" width="10" height="1520" as="geometry" />
+        </mxCell>
+        <mxCell id="weUQTeZrhC2L_bdFZUZM-55" value="&lt;b&gt;:&lt;/b&gt;Bookfunction" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=0;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};" parent="1" vertex="1">
+          <mxGeometry x="2070" y="60" width="100" height="1600" as="geometry" />
+        </mxCell>
+        <mxCell id="weUQTeZrhC2L_bdFZUZM-56" value="" style="html=1;points=[];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};fillColor=#d5e8d4;strokeColor=#82b366;" parent="weUQTeZrhC2L_bdFZUZM-55" vertex="1">
+          <mxGeometry x="45" y="60" width="10" height="1520" as="geometry" />
+        </mxCell>
+        <mxCell id="weUQTeZrhC2L_bdFZUZM-57" value="&lt;b&gt;:&lt;/b&gt;Book" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=0;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};" parent="1" vertex="1">
+          <mxGeometry x="2200" y="60" width="100" height="1600" as="geometry" />
+        </mxCell>
+        <mxCell id="weUQTeZrhC2L_bdFZUZM-58" value="" style="html=1;points=[];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};fillColor=#d5e8d4;strokeColor=#82b366;" parent="weUQTeZrhC2L_bdFZUZM-57" vertex="1">
+          <mxGeometry x="45" y="60" width="10" height="1520" as="geometry" />
+        </mxCell>
+        <mxCell id="weUQTeZrhC2L_bdFZUZM-59" value="Bookadded" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;" parent="1" source="weUQTeZrhC2L_bdFZUZM-54" target="weUQTeZrhC2L_bdFZUZM-49" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1820" y="280" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="1920" y="280" />
+            </Array>
+            <mxPoint x="1960" y="280" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="weUQTeZrhC2L_bdFZUZM-60" value="Bookadded" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;" parent="1" source="weUQTeZrhC2L_bdFZUZM-56" target="weUQTeZrhC2L_bdFZUZM-54" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1970" y="270" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="2065" y="270" />
+            </Array>
+            <mxPoint x="2110" y="270" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="weUQTeZrhC2L_bdFZUZM-61" value="Bookadded" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="2120" y="250" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="2218" y="250" />
+            </Array>
+            <mxPoint x="2248" y="250" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="weUQTeZrhC2L_bdFZUZM-62" value="sendRequest" style="html=1;verticalAlign=bottom;endArrow=block;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1830" y="140" as="sourcePoint" />
+            <Array as="points">
+              <mxPoint x="1890" y="140" />
+            </Array>
+            <mxPoint x="1960" y="140" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="weUQTeZrhC2L_bdFZUZM-63" value="Checkavailability" style="html=1;verticalAlign=bottom;endArrow=block;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;" parent="1" source="weUQTeZrhC2L_bdFZUZM-56" target="weUQTeZrhC2L_bdFZUZM-58" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="2120" y="170" as="sourcePoint" />
+            <Array as="points">
+              <mxPoint x="2180" y="170" />
+            </Array>
+            <mxPoint x="2250" y="170" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="weUQTeZrhC2L_bdFZUZM-64" value="alt" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+          <mxGeometry x="1490" y="160" width="770" height="1440" as="geometry" />
+        </mxCell>
+        <mxCell id="weUQTeZrhC2L_bdFZUZM-65" value="&lt;font color=&quot;#002aff&quot; style=&quot;font-size: 10px;&quot;&gt;&lt;b style=&quot;&quot;&gt;If Request is adding book&lt;/b&gt;&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="1545" y="155" width="140" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="weUQTeZrhC2L_bdFZUZM-66" value="availabiltyconfirmed" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;" parent="1" source="weUQTeZrhC2L_bdFZUZM-58" target="weUQTeZrhC2L_bdFZUZM-56" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="2120" y="194.57999999999998" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="2218" y="194.57999999999998" />
+            </Array>
+            <mxPoint x="2248" y="194.57999999999998" as="sourcePoint" />
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="weUQTeZrhC2L_bdFZUZM-67" value="Make_request" style="html=1;verticalAlign=bottom;endArrow=block;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;" parent="1" source="weUQTeZrhC2L_bdFZUZM-53" edge="1">
+          <mxGeometry x="-0.0033" relative="1" as="geometry">
+            <mxPoint x="1970" y="149.99999999999972" as="sourcePoint" />
+            <Array as="points">
+              <mxPoint x="2050" y="150" />
+            </Array>
+            <mxPoint x="2120" y="150" as="targetPoint" />
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="weUQTeZrhC2L_bdFZUZM-69" value="" style="endArrow=none;html=1;rounded=0;exitX=-0.006;exitY=0.619;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1.001;entryY=0.606;entryDx=0;entryDy=0;entryPerimeter=0;dashed=1;dashPattern=12 12;" parent="1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="1484.6100000000001" y="566.6300000000001" as="sourcePoint" />
+            <mxPoint x="2260" y="560" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="weUQTeZrhC2L_bdFZUZM-70" value="&lt;font color=&quot;#002aff&quot; style=&quot;font-size: 10px;&quot;&gt;&lt;b style=&quot;&quot;&gt;If book is not available&lt;/b&gt;&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="1620" y="370" width="120" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="weUQTeZrhC2L_bdFZUZM-71" value="Bookadded" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;" parent="1" edge="1">
+          <mxGeometry x="-0.0833" relative="1" as="geometry">
+            <mxPoint x="2125" y="459.99999999999994" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="2218" y="460" />
+            </Array>
+            <mxPoint x="2245" y="459.99999999999994" as="sourcePoint" />
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="weUQTeZrhC2L_bdFZUZM-72" value="Bookadded" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;" parent="1" target="weUQTeZrhC2L_bdFZUZM-54" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1980" y="480" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="2088" y="480" />
+            </Array>
+            <mxPoint x="2120" y="480" as="sourcePoint" />
+            <mxPoint x="1" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="weUQTeZrhC2L_bdFZUZM-73" value="Bookadded" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1825" y="500" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="1938" y="500" />
+            </Array>
+            <mxPoint x="1965" y="500" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="weUQTeZrhC2L_bdFZUZM-74" value="Bookadded" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;" parent="1" target="weUQTeZrhC2L_bdFZUZM-47" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1640" y="520" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="1763" y="520" />
+            </Array>
+            <mxPoint x="1820" y="530" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="weUQTeZrhC2L_bdFZUZM-75" value="alt" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+          <mxGeometry x="1620" y="180" width="670" height="370" as="geometry" />
+        </mxCell>
+        <mxCell id="weUQTeZrhC2L_bdFZUZM-81" value="" style="endArrow=classic;html=1;rounded=0;" parent="1" target="weUQTeZrhC2L_bdFZUZM-58" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="2255" y="200" as="sourcePoint" />
+            <mxPoint x="2310" y="230" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="2300" y="200" />
+              <mxPoint x="2300" y="231" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="weUQTeZrhC2L_bdFZUZM-85" value="&lt;span style=&quot;font-size: 10px;&quot;&gt;setquantity(quantity+1)&lt;/span&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" parent="1" vertex="1">
+          <mxGeometry x="2300" y="200" width="120" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="weUQTeZrhC2L_bdFZUZM-86" value="&lt;font color=&quot;#002aff&quot; style=&quot;font-size: 10px;&quot;&gt;&lt;b style=&quot;&quot;&gt;If book is available&lt;/b&gt;&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="1655" y="180" width="140" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="weUQTeZrhC2L_bdFZUZM-87" value="" style="endArrow=none;html=1;rounded=0;exitX=-0.003;exitY=0.507;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.507;entryDx=0;entryDy=0;entryPerimeter=0;dashed=1;dashPattern=8 8;" parent="1" source="weUQTeZrhC2L_bdFZUZM-75" target="weUQTeZrhC2L_bdFZUZM-75" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="1700" y="360" as="sourcePoint" />
+            <mxPoint x="1750" y="310" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="weUQTeZrhC2L_bdFZUZM-88" value="Add_book" style="html=1;verticalAlign=bottom;endArrow=block;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;" parent="1" source="weUQTeZrhC2L_bdFZUZM-56" target="weUQTeZrhC2L_bdFZUZM-58" edge="1">
+          <mxGeometry x="-0.0033" relative="1" as="geometry">
+            <mxPoint x="2100" y="390" as="sourcePoint" />
+            <Array as="points">
+              <mxPoint x="2181" y="390" />
+            </Array>
+            <mxPoint x="2251" y="390" as="targetPoint" />
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="weUQTeZrhC2L_bdFZUZM-89" value="" style="endArrow=classic;html=1;rounded=0;" parent="1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="2255" y="399.5" as="sourcePoint" />
+            <mxPoint x="2255" y="430.5" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="2300" y="399.5" />
+              <mxPoint x="2300" y="430.5" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="weUQTeZrhC2L_bdFZUZM-90" value="&lt;span style=&quot;font-size: 10px;&quot;&gt;setquantity(1)&lt;/span&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" parent="1" vertex="1">
+          <mxGeometry x="2300" y="400" width="80" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="weUQTeZrhC2L_bdFZUZM-91" value="&lt;font color=&quot;#002aff&quot; style=&quot;font-size: 10px;&quot;&gt;&lt;b style=&quot;&quot;&gt;If Request is Remove book&lt;/b&gt;&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="1485" y="570" width="140" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="weUQTeZrhC2L_bdFZUZM-93" value="BookRemoved" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;edgeStyle=elbowEdgeStyle;elbow=horizontal;curved=0;rounded=0;" parent="1" target="weUQTeZrhC2L_bdFZUZM-47" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1652.01" y="695" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="1752.01" y="694.66" />
+            </Array>
+            <mxPoint x="1822.01" y="695" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="weUQTeZrhC2L_bdFZUZM-94" value="BookRemoved" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;" parent="1" target="weUQTeZrhC2L_bdFZUZM-49" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1832.01" y="680" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="1927.01" y="680" />
+            </Array>
+            <mxPoint x="1972.01" y="680" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="weUQTeZrhC2L_bdFZUZM-95" value="BookRemoved" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;" parent="1" target="weUQTeZrhC2L_bdFZUZM-54" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1982.01" y="670" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="2072.01" y="670" />
+            </Array>
+            <mxPoint x="2122.01" y="670" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="weUQTeZrhC2L_bdFZUZM-96" value="BookRemoved" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="2127.01" y="650" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="2225.01" y="650" />
+            </Array>
+            <mxPoint x="2255.01" y="650" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="weUQTeZrhC2L_bdFZUZM-98" value="&lt;font color=&quot;#002aff&quot; style=&quot;font-size: 10px;&quot;&gt;&lt;b style=&quot;&quot;&gt;If book is not available&lt;/b&gt;&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="1627.01" y="770" width="120" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="weUQTeZrhC2L_bdFZUZM-99" value="Bookisnotfound" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;" parent="1" target="weUQTeZrhC2L_bdFZUZM-56" edge="1">
+          <mxGeometry x="-0.0833" relative="1" as="geometry">
+            <mxPoint x="2132.01" y="860" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="2225.01" y="860" />
+            </Array>
+            <mxPoint x="2252.01" y="860" as="sourcePoint" />
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="weUQTeZrhC2L_bdFZUZM-100" value="Bookisnotfound" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;" parent="1" target="weUQTeZrhC2L_bdFZUZM-54" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1987.01" y="880" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="2095.01" y="880" />
+            </Array>
+            <mxPoint x="2127.01" y="880" as="sourcePoint" />
+            <mxPoint x="1" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="weUQTeZrhC2L_bdFZUZM-101" value="Bookisnotfound" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;" parent="1" target="weUQTeZrhC2L_bdFZUZM-49" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1832.01" y="900" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="1945.01" y="900" />
+            </Array>
+            <mxPoint x="1972.01" y="900" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="weUQTeZrhC2L_bdFZUZM-102" value="Bookisnotfound" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;exitX=0.5;exitY=0.702;exitDx=0;exitDy=0;exitPerimeter=0;" parent="1" target="weUQTeZrhC2L_bdFZUZM-47" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1652.01" y="920" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="1770.01" y="920" />
+            </Array>
+            <mxPoint x="1827.01" y="920" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="weUQTeZrhC2L_bdFZUZM-103" value="alt" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+          <mxGeometry x="1620" y="580" width="670" height="380" as="geometry" />
+        </mxCell>
+        <mxCell id="weUQTeZrhC2L_bdFZUZM-104" value="" style="endArrow=classic;html=1;rounded=0;" parent="1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="2262.01" y="600" as="sourcePoint" />
+            <mxPoint x="2262.01" y="631" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="2307.01" y="600" />
+              <mxPoint x="2307.01" y="631" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="weUQTeZrhC2L_bdFZUZM-105" value="&lt;span style=&quot;font-size: 10px;&quot;&gt;setquantity(quantity-1)&lt;/span&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" parent="1" vertex="1">
+          <mxGeometry x="2307.01" y="600" width="120" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="weUQTeZrhC2L_bdFZUZM-106" value="&lt;font color=&quot;#002aff&quot; style=&quot;font-size: 10px;&quot;&gt;&lt;b style=&quot;&quot;&gt;If book is available&lt;/b&gt;&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="1662.01" y="590" width="140" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="weUQTeZrhC2L_bdFZUZM-107" value="" style="endArrow=none;html=1;rounded=0;exitX=-0.003;exitY=0.507;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.507;entryDx=0;entryDy=0;entryPerimeter=0;dashed=1;dashPattern=8 8;" parent="1" source="weUQTeZrhC2L_bdFZUZM-103" target="weUQTeZrhC2L_bdFZUZM-103" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="1707.01" y="760" as="sourcePoint" />
+            <mxPoint x="1757.01" y="710" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="weUQTeZrhC2L_bdFZUZM-111" value="Removebook" style="html=1;verticalAlign=bottom;endArrow=block;edgeStyle=elbowEdgeStyle;elbow=horizontal;curved=0;rounded=0;" parent="1" edge="1">
+          <mxGeometry x="-0.0033" relative="1" as="geometry">
+            <mxPoint x="2125" y="597.41" as="sourcePoint" />
+            <Array as="points">
+              <mxPoint x="2181" y="597.41" />
+            </Array>
+            <mxPoint x="2245" y="597.41" as="targetPoint" />
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="weUQTeZrhC2L_bdFZUZM-112" value="" style="endArrow=none;html=1;rounded=0;exitX=-0.006;exitY=0.619;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1.001;entryY=0.606;entryDx=0;entryDy=0;entryPerimeter=0;dashed=1;dashPattern=12 12;" parent="1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="1487.3100000000002" y="986.6300000000001" as="sourcePoint" />
+            <mxPoint x="2262.7" y="980" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="weUQTeZrhC2L_bdFZUZM-113" value="&lt;font color=&quot;#002aff&quot; style=&quot;font-size: 10px;&quot;&gt;&lt;b style=&quot;&quot;&gt;If Request is Update book&lt;/b&gt;&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="1487.7" y="990" width="140" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="weUQTeZrhC2L_bdFZUZM-114" value="Bookupdated" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;edgeStyle=elbowEdgeStyle;elbow=horizontal;curved=0;rounded=0;" parent="1" target="weUQTeZrhC2L_bdFZUZM-47" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1652.01" y="1135" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="1752.01" y="1134.6599999999999" />
+            </Array>
+            <mxPoint x="1822.01" y="1135" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="weUQTeZrhC2L_bdFZUZM-115" value="Bookupdated" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;" parent="1" target="weUQTeZrhC2L_bdFZUZM-49" edge="1">
+          <mxGeometry x="0.0084" relative="1" as="geometry">
+            <mxPoint x="1832.01" y="1120" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="1927.01" y="1120" />
+            </Array>
+            <mxPoint x="1972.01" y="1120" as="sourcePoint" />
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="weUQTeZrhC2L_bdFZUZM-116" value="Bookupdated" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;edgeStyle=elbowEdgeStyle;elbow=horizontal;curved=0;rounded=0;" parent="1" target="weUQTeZrhC2L_bdFZUZM-54" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1982.01" y="1110" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="2072.01" y="1110" />
+            </Array>
+            <mxPoint x="2122.01" y="1110" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="weUQTeZrhC2L_bdFZUZM-117" value="Bookupdated" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;" parent="1" target="weUQTeZrhC2L_bdFZUZM-56" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="2127.01" y="1090" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="2225.01" y="1090" />
+            </Array>
+            <mxPoint x="2255.01" y="1090" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="weUQTeZrhC2L_bdFZUZM-118" value="&lt;font color=&quot;#002aff&quot; style=&quot;font-size: 10px;&quot;&gt;&lt;b style=&quot;&quot;&gt;If book is not available&lt;/b&gt;&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="1627.01" y="1210" width="120" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="weUQTeZrhC2L_bdFZUZM-119" value="Bookisnotfound" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;" parent="1" source="weUQTeZrhC2L_bdFZUZM-58" target="weUQTeZrhC2L_bdFZUZM-56" edge="1">
+          <mxGeometry x="-0.0833" relative="1" as="geometry">
+            <mxPoint x="2132.01" y="1300" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="2225.01" y="1300" />
+            </Array>
+            <mxPoint x="2252.01" y="1300" as="sourcePoint" />
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="weUQTeZrhC2L_bdFZUZM-120" value="Bookisnotfound" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;" parent="1" source="weUQTeZrhC2L_bdFZUZM-56" target="weUQTeZrhC2L_bdFZUZM-54" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1987.01" y="1320" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="2095.01" y="1320" />
+            </Array>
+            <mxPoint x="2127.01" y="1320" as="sourcePoint" />
+            <mxPoint x="1" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="weUQTeZrhC2L_bdFZUZM-121" value="Bookisnotfound" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;" parent="1" source="weUQTeZrhC2L_bdFZUZM-54" target="weUQTeZrhC2L_bdFZUZM-49" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1832.01" y="1340" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="1945.01" y="1340" />
+            </Array>
+            <mxPoint x="1972.01" y="1340" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="weUQTeZrhC2L_bdFZUZM-122" value="Bookisnotfound" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;" parent="1" source="weUQTeZrhC2L_bdFZUZM-49" target="weUQTeZrhC2L_bdFZUZM-47" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1652.01" y="1360" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="1770.01" y="1360" />
+            </Array>
+            <mxPoint x="1827.01" y="1360" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="weUQTeZrhC2L_bdFZUZM-123" value="alt" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+          <mxGeometry x="1620" y="1020" width="670" height="380" as="geometry" />
+        </mxCell>
+        <mxCell id="weUQTeZrhC2L_bdFZUZM-124" value="" style="endArrow=classic;html=1;rounded=0;" parent="1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="2262.01" y="1040" as="sourcePoint" />
+            <mxPoint x="2262.01" y="1071" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="2307.01" y="1040" />
+              <mxPoint x="2307.01" y="1071" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="weUQTeZrhC2L_bdFZUZM-125" value="&lt;font color=&quot;#002aff&quot; style=&quot;font-size: 10px;&quot;&gt;&lt;b style=&quot;&quot;&gt;If book is available&lt;/b&gt;&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="1662.01" y="1030" width="140" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="weUQTeZrhC2L_bdFZUZM-126" value="" style="endArrow=none;html=1;rounded=0;exitX=-0.003;exitY=0.507;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.507;entryDx=0;entryDy=0;entryPerimeter=0;dashed=1;dashPattern=8 8;" parent="1" source="weUQTeZrhC2L_bdFZUZM-123" target="weUQTeZrhC2L_bdFZUZM-123" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="1707.01" y="1200" as="sourcePoint" />
+            <mxPoint x="1757.01" y="1150" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="weUQTeZrhC2L_bdFZUZM-127" value="Updatebook" style="html=1;verticalAlign=bottom;endArrow=block;edgeStyle=elbowEdgeStyle;elbow=horizontal;curved=0;rounded=0;" parent="1" edge="1">
+          <mxGeometry x="-0.0033" relative="1" as="geometry">
+            <mxPoint x="2125" y="1037.4099999999999" as="sourcePoint" />
+            <Array as="points">
+              <mxPoint x="2181" y="1037.4099999999999" />
+            </Array>
+            <mxPoint x="2245" y="1037.4099999999999" as="targetPoint" />
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="HedMUkQoNH79xcugtExm" name="Page-2">
+    <mxGraphModel dx="910" dy="459" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="Rls-Iz4Cob3NLQud9KF8-1" value="Student" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=0;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};" parent="1" vertex="1">
+          <mxGeometry x="30" y="80" width="100" height="420" as="geometry" />
+        </mxCell>
+        <mxCell id="Rls-Iz4Cob3NLQud9KF8-2" value="" style="html=1;points=[];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};fillColor=#d5e8d4;strokeColor=#82b366;" parent="Rls-Iz4Cob3NLQud9KF8-1" vertex="1">
+          <mxGeometry x="45" y="60" width="10" height="360" as="geometry" />
+        </mxCell>
+        <mxCell id="Rls-Iz4Cob3NLQud9KF8-3" value="Boundary" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=0;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};" parent="1" vertex="1">
+          <mxGeometry x="210" y="80" width="100" height="420" as="geometry" />
+        </mxCell>
+        <mxCell id="Rls-Iz4Cob3NLQud9KF8-4" value="" style="html=1;points=[];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};fillColor=#d5e8d4;strokeColor=#82b366;" parent="Rls-Iz4Cob3NLQud9KF8-3" vertex="1">
+          <mxGeometry x="45" y="60" width="10" height="360" as="geometry" />
+        </mxCell>
+        <mxCell id="Rls-Iz4Cob3NLQud9KF8-5" value="Make_reservation" style="html=1;verticalAlign=bottom;endArrow=block;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="85" y="150" as="sourcePoint" />
+            <Array as="points">
+              <mxPoint x="170" y="150" />
+            </Array>
+            <mxPoint x="255" y="150" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Rls-Iz4Cob3NLQud9KF8-6" value="Bookingconfirmed" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="85" y="334.58" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="180" y="334.58" />
+            </Array>
+            <mxPoint x="255" y="334.58" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Rls-Iz4Cob3NLQud9KF8-7" value="" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" parent="1" vertex="1">
+          <mxGeometry x="65" y="10" width="30" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Rls-Iz4Cob3NLQud9KF8-8" value="Control" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=0;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};" parent="1" vertex="1">
+          <mxGeometry x="360" y="80" width="100" height="420" as="geometry" />
+        </mxCell>
+        <mxCell id="Rls-Iz4Cob3NLQud9KF8-9" value="" style="html=1;points=[];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};fillColor=#d5e8d4;strokeColor=#82b366;" parent="Rls-Iz4Cob3NLQud9KF8-8" vertex="1">
+          <mxGeometry x="45" y="60" width="10" height="340" as="geometry" />
+        </mxCell>
+        <mxCell id="Rls-Iz4Cob3NLQud9KF8-10" value="&lt;b&gt;:&lt;/b&gt;Book_reservation" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=0;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};" parent="1" vertex="1">
+          <mxGeometry x="510" y="80" width="100" height="420" as="geometry" />
+        </mxCell>
+        <mxCell id="Rls-Iz4Cob3NLQud9KF8-11" value="" style="html=1;points=[];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};fillColor=#d5e8d4;strokeColor=#82b366;" parent="Rls-Iz4Cob3NLQud9KF8-10" vertex="1">
+          <mxGeometry x="45" y="60" width="10" height="340" as="geometry" />
+        </mxCell>
+        <mxCell id="Rls-Iz4Cob3NLQud9KF8-12" value="&lt;b&gt;:&lt;/b&gt;Book" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=0;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};" parent="1" vertex="1">
+          <mxGeometry x="640" y="80" width="100" height="420" as="geometry" />
+        </mxCell>
+        <mxCell id="Rls-Iz4Cob3NLQud9KF8-13" value="" style="html=1;points=[];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};fillColor=#d5e8d4;strokeColor=#82b366;" parent="Rls-Iz4Cob3NLQud9KF8-12" vertex="1">
+          <mxGeometry x="45" y="60" width="10" height="340" as="geometry" />
+        </mxCell>
+        <mxCell id="kLahWvpcaxsp_l7JBDAP-1" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" vertex="1" parent="Rls-Iz4Cob3NLQud9KF8-12">
+          <mxGeometry x="60" y="180" width="10" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="kLahWvpcaxsp_l7JBDAP-2" value="Setquantity(quantity-1)" style="html=1;align=left;spacingLeft=2;endArrow=block;rounded=0;edgeStyle=orthogonalEdgeStyle;curved=0;rounded=0;" edge="1" target="kLahWvpcaxsp_l7JBDAP-1" parent="Rls-Iz4Cob3NLQud9KF8-12">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="60" y="160" as="sourcePoint" />
+            <Array as="points">
+              <mxPoint x="90" y="190" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Rls-Iz4Cob3NLQud9KF8-14" value="Bookingconfirmed" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;" parent="1" source="Rls-Iz4Cob3NLQud9KF8-9" target="Rls-Iz4Cob3NLQud9KF8-4" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="270" y="320" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="365" y="320" />
+            </Array>
+            <mxPoint x="400" y="320" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Rls-Iz4Cob3NLQud9KF8-15" value="Bookingconfirmed" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;" parent="1" source="Rls-Iz4Cob3NLQud9KF8-11" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="415" y="310" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="510" y="310" />
+            </Array>
+            <mxPoint x="545" y="310" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Rls-Iz4Cob3NLQud9KF8-16" value="Bookingconfirmed" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="560" y="290" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="658" y="290" />
+            </Array>
+            <mxPoint x="688" y="290" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Rls-Iz4Cob3NLQud9KF8-17" value="Send_reservation_data" style="html=1;verticalAlign=bottom;endArrow=block;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="270" y="170" as="sourcePoint" />
+            <Array as="points">
+              <mxPoint x="330" y="170" />
+            </Array>
+            <mxPoint x="400" y="170" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Rls-Iz4Cob3NLQud9KF8-18" value="Checkavailability" style="html=1;verticalAlign=bottom;endArrow=block;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;" parent="1" source="Rls-Iz4Cob3NLQud9KF8-11" target="Rls-Iz4Cob3NLQud9KF8-13" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="560" y="190" as="sourcePoint" />
+            <Array as="points">
+              <mxPoint x="620" y="190" />
+            </Array>
+            <mxPoint x="690" y="190" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Rls-Iz4Cob3NLQud9KF8-19" value="alt" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+          <mxGeometry x="60" y="200" width="640" height="270" as="geometry" />
+        </mxCell>
+        <mxCell id="Rls-Iz4Cob3NLQud9KF8-20" value="&lt;font color=&quot;#002aff&quot; style=&quot;font-size: 10px;&quot;&gt;&lt;b style=&quot;&quot;&gt;If book is available&lt;/b&gt;&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="110" y="200" width="120" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="Rls-Iz4Cob3NLQud9KF8-21" value="availabiltyconfirmed" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="565" y="217.57999999999993" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="658" y="217.57999999999998" />
+            </Array>
+            <mxPoint x="685" y="217.57999999999993" as="sourcePoint" />
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Rls-Iz4Cob3NLQud9KF8-22" value="Make_reservation" style="html=1;verticalAlign=bottom;endArrow=block;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="415" y="179.99999999999972" as="sourcePoint" />
+            <Array as="points">
+              <mxPoint x="495" y="180" />
+            </Array>
+            <mxPoint x="555" y="179.99999999999972" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Rls-Iz4Cob3NLQud9KF8-23" value="Reservebook" style="html=1;verticalAlign=bottom;endArrow=block;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="565" y="240" as="sourcePoint" />
+            <Array as="points">
+              <mxPoint x="620" y="240" />
+            </Array>
+            <mxPoint x="685" y="240" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Rls-Iz4Cob3NLQud9KF8-24" value="" style="endArrow=none;html=1;rounded=0;exitX=-0.006;exitY=0.619;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1.001;entryY=0.606;entryDx=0;entryDy=0;entryPerimeter=0;dashed=1;dashPattern=12 12;" parent="1" source="Rls-Iz4Cob3NLQud9KF8-19" target="Rls-Iz4Cob3NLQud9KF8-19" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="320" y="400" as="sourcePoint" />
+            <mxPoint x="370" y="350" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Rls-Iz4Cob3NLQud9KF8-25" value="&lt;font color=&quot;#002aff&quot; style=&quot;font-size: 10px;&quot;&gt;&lt;b style=&quot;&quot;&gt;If book is not available&lt;/b&gt;&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="60" y="370" width="120" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="Rls-Iz4Cob3NLQud9KF8-26" value="Booknotavailable" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;" parent="1" source="Rls-Iz4Cob3NLQud9KF8-13" target="Rls-Iz4Cob3NLQud9KF8-11" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="560" y="384.58" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="658" y="384.58" />
+            </Array>
+            <mxPoint x="688" y="384.58" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Rls-Iz4Cob3NLQud9KF8-27" value="Booknotavailable" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;" parent="1" source="Rls-Iz4Cob3NLQud9KF8-11" target="Rls-Iz4Cob3NLQud9KF8-9" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="430" y="400.42" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="523" y="400" />
+            </Array>
+            <mxPoint x="550" y="400.42" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Rls-Iz4Cob3NLQud9KF8-28" value="Booknotavailable" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;" parent="1" source="Rls-Iz4Cob3NLQud9KF8-9" target="Rls-Iz4Cob3NLQud9KF8-4" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="270" y="410" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="378" y="410" />
+            </Array>
+            <mxPoint x="410" y="410" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Rls-Iz4Cob3NLQud9KF8-29" value="Booknotavailable" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;" parent="1" source="Rls-Iz4Cob3NLQud9KF8-4" target="Rls-Iz4Cob3NLQud9KF8-2" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="95" y="420" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="208" y="420" />
+            </Array>
+            <mxPoint x="235" y="420" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
