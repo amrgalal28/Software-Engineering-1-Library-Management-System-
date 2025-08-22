@@ -1,0 +1,16 @@
+Tue May 07 12:43:25 EEST 2024 : Apache Derby Network Server - 10.14.2.0 - (1828579) started and ready to accept connections on port 1527
+----------------------------------------------------------------
+Tue May 07 12:43:26 EEST 2024:
+Booting Derby version The Apache Software Foundation - Apache Derby - 10.14.2.0 - (1828579): instance a816c00e-018f-526f-bb8d-ffffbee8faee 
+on database directory D:\BUE\year 1\semester 2\Software engineering\SE phase 3\Library with class loader jdk.internal.loader.ClassLoaders$AppClassLoader@c387f44 
+Loaded from file:/D:/BUE/year%201/semester%202/Software%20engineering/db-derby-10.14.2.0-bin/lib/derby.jar
+java.vendor=Eclipse Adoptium
+java.runtime.version=17.0.10+7
+user.dir=D:\BUE\year 1\semester 2\Software engineering\db-derby-10.14.2.0-bin
+os.name=Windows 11
+os.arch=amd64
+os.version=10.0
+derby.system.home=D:\BUE\year 1\semester 2\Software engineering\SE phase 3
+Database Class Loader started - derby.database.classpath=''
+----------------------------------------------------------------
+Tue May 07 13:34:09 EEST 2024: Shutting down Derby engine
